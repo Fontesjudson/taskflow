@@ -43,7 +43,7 @@ function TarefaItem({
         </button>
         )}
 
-        <button className={styles.btnDeletar} onClick={onDeletar} title='excluir tarefa'>
+        <button className={styles.btnDeletar} onClick={onDeletar} title='excluir tarefa' aria-label='Excluir tarefa'>
           X
         </button>
         </div>

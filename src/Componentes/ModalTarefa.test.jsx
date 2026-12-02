@@ -2,7 +2,7 @@ import { describe, test, expect, vi } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import ModalTarefa from './ModalTarefa';
-import { AuthProvider } from '../contexts/AuthContext';
+import { AuthProvider } from '../Contexts/AuthContext';
 
 const prioridades = [
    { id: 1, descricao: 'Alto' },
